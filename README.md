@@ -19,7 +19,7 @@ Oi, eu sou o **Barney** (João Leonardo), do Rio de Janeiro. Faço aplicativos p
 ### Projetos
 
 <p align="center">
-  <a href="https://github.com/barneybots/CodingParty"><img src="./projetos/codingparty.svg" alt="CodingParty: um canvas onde vários agentes de IA trabalham juntos, cada um no seu terminal." width="405"></a>
+  <a href="https://github.com/barneybots/CodingParty"><img src="./projetos/codingparty.svg" alt="CodingParty: sua equipe de agentes de IA num console só. Você escreve numa linha e eles trabalham." width="405"></a>
   <a href="https://eqp.wtf/bycord"><img src="./projetos/bycord.svg" alt="Bycord: meu client mod para o Discord, grátis, de código aberto e com temas próprios." width="405"></a>
   <a href="https://lowrender.xyz/barney/inicio/projetos/tickrate"><img src="./projetos/tickrate.svg" alt="Tickrate: ajustes de mouse, sistema e tela para quem joga, num app leve em Rust." width="405"></a>
   <a href="https://lowrender.xyz/barney/inicio/projetos/bhop"><img src="./projetos/bhop.svg" alt="Bhop: um jogo de bunny hop no navegador, com a física do Counter-Strike: Source." width="405"></a>
